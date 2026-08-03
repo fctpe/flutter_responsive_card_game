@@ -12,6 +12,17 @@ Responsive design utilities specifically built for card-based mobile games.
 - 🎯 **Production-tested** - Powers 150+ card game
 - 🔧 **Flexible baseline** - iPhone 16 reference
 - ⚡ **Lightweight** - No external dependencies
+- ✅ **Actually tested** - 14 widget tests covering scale clamping, the device
+  breakpoints, and the 2:3 card ratio on every device class
+
+> This package shipped with the untouched `flutter create` template test — one
+> for a `Calculator` class that does not exist here. It did not fail, it did not
+> *compile*, so the suite was unrunnable and the package had the appearance of
+> tests and none of the substance. Replaced with
+> [`test/flutter_responsive_card_game_test.dart`](test/flutter_responsive_card_game_test.dart),
+> which pins the clamp bounds (0.8–1.2 width, 0.85–1.15 height), asserts the 750
+> and 920 px breakpoints are inclusive exactly where the doc comments say, and
+> checks the card ratio holds on iPhone SE, 16, and 16 Pro Max.
 
 ## Installation
 
