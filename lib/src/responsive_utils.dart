@@ -284,7 +284,7 @@ class ResponsiveUtils {
     const double standardFullCardWidth = 120.0; // Standard full card width
     
     // Calculate base scale using consistent dimensions for all devices
-    final baseScale = standardBaseWidth / standardFullCardWidth;
+    const double baseScale = standardBaseWidth / standardFullCardWidth;
     return baseScale * 0.95; // Use standard scale multiplier for all devices
   }
 }
